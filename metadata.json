@@ -1,0 +1,8 @@
+{
+  "name": "Name Tracing Worksheet Maker",
+  "description": "Customize child names, illustrations, tracing lines & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

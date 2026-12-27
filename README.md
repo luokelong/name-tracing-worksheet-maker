@@ -6,6 +6,10 @@
 
 Create personalized, print-ready handwriting practice sheets for preschoolers and kindergarteners in seconds right from your browser—no design software or special fonts required. **Name Tracing Worksheet Maker** turns any child's name (or an entire classroom roster) into crisp, 100% vector three-line primary handwriting worksheets with adorable illustrations, customizable tracing styles, and instant **US Letter** and **A4** PDF export.
 
+Visit [https://printreadytool.com/tools/name-tracing-worksheet-maker](https://printreadytool.com/tools/name-tracing-worksheet-maker) to try out online tool.
+
+![Name Tracing Worksheet Maker](https://static.printreadytool.com/tool-preview/1798367653288-7d9js9.png)
+
 ## Key Features
 
 - **Authentic Primary Single-Stroke Tracing Letters** — Every letter (`A–Z`, `a–z`, `0–9`, and common punctuation) is rendered as crisp, single-stroke primary manuscript vector paths aligned accurately to solid top lines, dashed midlines, solid baselines, and descender space.
@@ -20,21 +24,21 @@ Create personalized, print-ready handwriting practice sheets for preschoolers an
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Clean black-and-white outlined header and coloring-ready line-art illustration | Everyday home printing, classroom photocopies, and trace-and-color practice |
-| **Dino Blue** | Pro | Classic royal blue top banner with full-color coral & sky accents and crisp charcoal guidelines | Colorful home practice sheets and laminated dry-erase binders |
-| **Pastel Rainbow** | Pro | Soft periwinkle banner with playful pastel artwork and color-coded blue/coral/green primary lines | Early writers learning sky-line, midline, and grass-line letter placement |
-| **Warm Coral** | Pro | Warm ivory paper background with terracotta banner, golden-ochre & teal accents, and espresso rules | Aesthetic homeschool packets and nursery learning stations |
+| Theme              | Tier | Visual Style                                                                                        | Best For                                                                    |
+| ------------------ | ---- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| **Ink Saver**      | Free | Clean black-and-white outlined header and coloring-ready line-art illustration                      | Everyday home printing, classroom photocopies, and trace-and-color practice |
+| **Dino Blue**      | Pro  | Classic royal blue top banner with full-color coral & sky accents and crisp charcoal guidelines     | Colorful home practice sheets and laminated dry-erase binders               |
+| **Pastel Rainbow** | Pro  | Soft periwinkle banner with playful pastel artwork and color-coded blue/coral/green primary lines   | Early writers learning sky-line, midline, and grass-line letter placement   |
+| **Warm Coral**     | Pro  | Warm ivory paper background with terracotta banner, golden-ochre & teal accents, and espresso rules | Aesthetic homeschool packets and nursery learning stations                  |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier exports using the **Ink Saver** theme include a subtle centered `PrintReadyTool.com` footer credit; Pro members and Pro themes export completely watermark-free.
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -54,21 +58,27 @@ Create personalized, print-ready handwriting practice sheets for preschoolers an
 ## Frequently Asked Questions
 
 ### Why do the dotted letters look crisp even when printed large?
+
 Every tracing letter, guideline, and character illustration is generated as pure scalable vector paths rather than a pixelated image, so dots, dashes, and curves stay razor-sharp on any home inkjet or school laser printer.
 
 ### Can I make worksheets for an entire class at once?
+
 Yes. Switch **1. Student Name(s)** to **Classroom Batch** and type or paste one student name per line (up to 20 names). All pages appear stacked in the live preview and export together into a single multi-page PDF.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. You can switch between **Dino Blue**, **Pastel Rainbow**, and **Warm Coral** at any time to inspect live changes before downloading with Pro access, or select **Ink Saver** for free export.
 
 ### Does the printed worksheet include a watermark?
+
 Free-tier exports using the free **Ink Saver** theme include a small, non-intrusive `PrintReadyTool.com` credit centered in the bottom margin. Upgrading to Pro removes the credit on free themes, and Pro themes never include a watermark.
 
 ### What happens if a child has a long full name?
+
 Tracing rows automatically scale long names horizontally to fit neatly inside the 36 pt printable margins while keeping letters seated cleanly on the primary baseline and maintaining uniform dot spacing.
 
 ### Will my worksheet settings be saved if I refresh the page?
+
 Yes. Your customized names, title, prompt, illustration, guideline controls, paper size, and theme are automatically saved locally in your browser and restored the next time you open the tool.
 
 ## Keywords
